@@ -1,0 +1,24 @@
+{
+  "headline": "Oleada Web",
+  "menu": [
+    {
+      "icon": "live-tv",
+      "label": "Abrir Oleada TV",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,4,2",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "Oleada TV Online",
+            "titleFooter": "Abrir reproductor web",
+            "action": "link:https://oleada-tv.online"
+          }
+        ]
+      }
+    }
+  ]
+}
