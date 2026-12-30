@@ -1,5 +1,5 @@
 {
   "name": "Oleada Web",
   "version": "1.0.0",
-  "parameter":https://raw.githubusercontent.com/Rosamuerta91/Public/main/Max/menu.json
+  "parameter":"menu:menu.json"
 }
